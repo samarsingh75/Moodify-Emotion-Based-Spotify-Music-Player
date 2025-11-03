@@ -8,9 +8,9 @@ import random
 import os
 
 # ------------------- USER / SPOTIFY CONFIG -------------------
-CLIENT_ID = "b98815ad01674c5fa733e0627a1fb1cd"
-CLIENT_SECRET = "a711d89dc892491d989deeb5ea79be5a"
-REDIRECT_URI = "http://127.0.0.1:8888/callback"
+CLIENT_ID = "YOUR CLIENT ID"
+CLIENT_SECRET = "YOUR CLIENT SECRET"
+REDIRECT_URI = "REDIRECTWEB"
 SCOPE = "user-read-playback-state user-modify-playback-state playlist-read-private"
 
 PLAYLISTS = {
@@ -243,3 +243,4 @@ root.protocol("WM_DELETE_WINDOW", stop_and_exit)
 update_now_playing()
 
 root.mainloop()
+
